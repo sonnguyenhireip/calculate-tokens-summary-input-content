@@ -1,0 +1,151 @@
+:root {
+  --box-width: 300px;
+}
+body {
+  font-family: Inter, Roboto, system-ui, -apple-system, sans-serif;
+  padding: 20px;
+}
+.app-root h1 {
+  margin: 0 0 16px;
+}
+.layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+.panel {
+  flex: 1;
+  min-width: 320px;
+}
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  font-size: 14px;
+}
+.token.on-first {
+  background: linear-gradient(90deg, #e6ffeb, #dff7df);
+  border-radius: 2px;
+  font-family: inherit;
+}
+.display-box {
+  width: var(--box-width);
+  border: 1px solid #ddd;
+  padding: 12px;
+  min-height: 48px;
+  white-space: normal;
+  /* Ensure words are not broken mid-word by default. If a single word is
+     wider than the container it may overflow; that's an exceptional case.
+     We avoid `break-word` which forces mid-word breaks. */
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+.token {
+  display: inline;
+}
+.token.word {
+  color: #111;
+  /* Keep each whole word unbreakable so it will move to the next line if it
+     doesn't fully fit at the end of the current line. Using nowrap keeps
+     the word as an atomic unit for wrapping behavior. */
+  white-space: nowrap;
+  display: inline-block;
+  vertical-align: baseline;
+}
+.token.space {
+  color: transparent;
+}
+.info {
+  margin-top: 12px;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+.controls button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  background: #fff;
+  cursor: pointer;
+}
+.controls .lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 6px;
+}
+.token-inspector {
+  margin-top: 12px;
+}
+.token-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.token-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  cursor: pointer;
+}
+.token-chip.on-first {
+  background: linear-gradient(90deg, #e6ffeb, #dff7df);
+  border-color: #bde5bb;
+}
+.token-chip .idx {
+  font-size: 11px;
+  color: #666;
+  margin-right: 6px;
+}
+.token-chip .txt {
+  font-size: 13px;
+}
+.flag {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+.first-line {
+  background: #dff7df;
+  border: 1px solid #bde5bb;
+}
+.rest {
+  background: #e7f0ff;
+  border: 1px solid #b9d1ff;
+}
+.flag.true {
+  background: #ffd9d9;
+  border: 1px solid #ffb3b3;
+}
+.flag.false {
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+}
+.legend {
+  margin-top: 18px;
+}
+.sample {
+  display: inline-block;
+  width: 28px;
+  height: 14px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.sample.first-line {
+  background: #dff7df;
+  border: 1px solid #bde5bb;
+}
+.sample.rest {
+  background: #e7f0ff;
+  border: 1px solid #b9d1ff;
+}
